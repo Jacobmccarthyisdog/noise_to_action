@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "as_of_date": "2026-11-19",
-  "generated_at": "2026-11-19T21:02:53.636052+00:00",
+  "as_of_date": "2026-11-27",
+  "generated_at": "2026-11-27T21:42:23.779056+00:00",
   "period": "YTD",
   "benchmark": "SPY",
   "model": "gpt-4o-mini",
@@ -9,60 +9,60 @@
   "status": "success",
   "source": "openai",
   "payload": {
-    "as_of_date": "2026-11-19",
+    "as_of_date": "2026-11-27",
     "period": "YTD",
     "benchmark": "SPY",
-    "benchmark_return": 0.056403341125834894,
+    "benchmark_return": 0.07482071451900296,
     "portfolio_count": 8,
-    "avg_portfolio_return": 0.07648785737940787,
-    "avg_alpha": 0.02008451625357298,
+    "avg_portfolio_return": 0.08743852774870695,
+    "avg_alpha": 0.012617813229703984,
     "top_portfolio": {
       "name": "Random A",
-      "return": 0.34242098815726796,
-      "dollar_change": 342.42098815726786,
-      "current_value": 1342.4209881572679,
+      "return": 0.40370672605275826,
+      "dollar_change": 403.7067260527583,
+      "current_value": 1403.7067260527583,
       "max_drawdown": -0.1459451122224198
     },
     "bottom_portfolio": {
       "name": "Random B",
-      "return": -0.031152487876828894,
-      "dollar_change": -31.1524878768289,
-      "current_value": 968.8475121231711,
-      "max_drawdown": -0.24735236093535407
+      "return": -0.03360862578717483,
+      "dollar_change": -33.60862578717479,
+      "current_value": 966.3913742128252,
+      "max_drawdown": -0.2580542079421775
     },
     "most_volatile": {
       "name": "Random B",
-      "return": -0.031152487876828894,
-      "dollar_change": -31.1524878768289,
-      "current_value": 968.8475121231711,
-      "max_drawdown": -0.24735236093535407,
-      "volatility": 0.02054488010224479
+      "return": -0.03360862578717483,
+      "dollar_change": -33.60862578717479,
+      "current_value": 966.3913742128252,
+      "max_drawdown": -0.2580542079421775,
+      "volatility": 0.021761292525715143
     },
     "top_holding": {
       "ticker": "PANW",
       "portfolio": "Random A",
-      "return": 1.3372100600936192,
-      "dollar_change": 275.57224918409304,
-      "current_value": 481.6522491840931
+      "return": 1.3697098897792341,
+      "dollar_change": 282.26981408570464,
+      "current_value": 488.3498140857046
     },
     "bottom_holding": {
       "ticker": "ALB",
       "portfolio": "Random B",
-      "return": -0.46983639219340523,
-      "dollar_change": -63.4279129461097,
-      "current_value": 71.5720870538903
+      "return": -0.4700281021890337,
+      "dollar_change": -63.453793795519545,
+      "current_value": 71.54620620448046
     },
     "generated_from": "build_ytd_metrics_snapshot_v1"
   },
   "headline": "Portfolio Outperforms SPY YTD",
-  "summary": "As of November 19, 2026, the portfolio has delivered an average return of 7.65%, exceeding the SPY benchmark return of 5.64% by 2.01%. This outperformance indicates that the portfolio is effectively navigating the current market environment, which can be particularly valuable during times of macro uncertainty or volatility. The top portfolio, 'Random A', has achieved a remarkable return of 34.24%, contributing significantly to the overall performance. In contrast, the weakest portfolio, 'Random B', has returned -3.12%, highlighting the variability within the portfolio set. The average alpha of 2.01% further emphasizes that the portfolio is not only growing but also outperforming its benchmark. Note: Updated 30 minutes before and after market close.",
-  "insight_text": "As of November 19, 2026, the portfolio has delivered an average return of 7.65%, exceeding the SPY benchmark return of 5.64% by 2.01%. This outperformance indicates that the portfolio is effectively navigating the current market environment, which can be particularly valuable during times of macro uncertainty or volatility. The top portfolio, 'Random A', has achieved a remarkable return of 34.24%, contributing significantly to the overall performance. In contrast, the weakest portfolio, 'Random B', has returned -3.12%, highlighting the variability within the portfolio set. The average alpha of 2.01% further emphasizes that the portfolio is not only growing but also outperforming its benchmark. Note: Updated 30 minutes before and after market close.",
+  "summary": "As of November 27, 2026, the portfolio set is outperforming the SPY benchmark with an average return of 8.74% compared to SPY's 7.48%. This outperformance indicates that the portfolio is effectively navigating the current market environment, which can be particularly valuable during times of macroeconomic uncertainty. The current average alpha of 1.26% suggests that the portfolios are not only gaining in absolute terms but are also exceeding the benchmark's performance. The top portfolio, 'Random A', has delivered a significant return of 40.37%, driven by its strongest holding, PANW, which has returned 136.97%. In contrast, 'Random B' is the weakest portfolio, showing a return of -3.36%, with its bottom holding, ALB, down 47.00%. Note: Updated 30 minutes before and after market close.",
+  "insight_text": "As of November 27, 2026, the portfolio set is outperforming the SPY benchmark with an average return of 8.74% compared to SPY's 7.48%. This outperformance indicates that the portfolio is effectively navigating the current market environment, which can be particularly valuable during times of macroeconomic uncertainty. The current average alpha of 1.26% suggests that the portfolios are not only gaining in absolute terms but are also exceeding the benchmark's performance. The top portfolio, 'Random A', has delivered a significant return of 40.37%, driven by its strongest holding, PANW, which has returned 136.97%. In contrast, 'Random B' is the weakest portfolio, showing a return of -3.36%, with its bottom holding, ALB, down 47.00%. Note: Updated 30 minutes before and after market close.",
   "takeaways": [
-    "Average portfolio return is 7.65%, outperforming SPY's 5.64%.",
-    "Top portfolio 'Random A' shows a strong return of 34.24%.",
-    "Weakest portfolio 'Random B' has a return of -3.12%.",
-    "Current average alpha is 2.01%, indicating effective performance relative to SPY.",
-    "The portfolio's performance is particularly relevant in the context of market volatility."
+    "Average portfolio return is 8.74%, outperforming SPY's 7.48%.",
+    "Current average alpha stands at 1.26%, indicating relative strength.",
+    "Top portfolio 'Random A' shows a return of 40.37%, led by holding PANW at 136.97%.",
+    "Weakest portfolio 'Random B' has a return of -3.36%, with holding ALB down 47.00%.",
+    "Outperformance versus SPY signals resilience in the current market landscape."
   ],
   "update_note": "Updated 30 minutes before and after market close."
 }
