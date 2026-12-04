@@ -36,7 +36,7 @@ body {
   font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
 }
 
-main { width: 100%; margin: 0; padding: 0; }
+main { width: 100%; margin: 0; padding: 0; overflow-x: clip; }
 
 h1, h2, h3,
 .metric-value, .ticker-price, .ranking-value, .ranking-badge,
@@ -148,11 +148,12 @@ p { color: var(--ink-soft); }
   place-items: center;
   pointer-events: none;
   opacity: .88;
+  overflow: clip;
 }
 .hero-signal::before {
   content: "";
   position: absolute;
-  inset: -13% -5%;
+  inset: -13% 0;
   border-radius: 54% 46% 58% 42% / 42% 53% 47% 58%;
   background: radial-gradient(ellipse at 50% 50%, rgba(123, 199, 242, .24), rgba(123, 199, 242, .08) 53%, transparent 72%);
 }
@@ -462,7 +463,7 @@ tbody tr:hover td { background: #eaf5fb; }
 .site-footer b { color: var(--sky); }
 
 @media (max-width: 920px) {
-  .hero-signal { right: -70px; top: 125px; width: 56vw; opacity: .28; }
+  .hero-signal { right: 0; top: 125px; width: 56vw; opacity: .28; }
   .ai-card { grid-template-columns: 1fr; }
   .ai-card h2 { margin-bottom: 28px; }
   .takeaways { margin-top: 18px; }
@@ -480,7 +481,7 @@ tbody tr:hover td { background: #eaf5fb; }
   .hero { min-height: 430px; }
   .hero-content { width: calc(100% - 40px); min-height: 430px; padding: 46px 0; }
   .hero h1 { font-size: clamp(3.5rem, 16vw, 5.5rem); }
-  .hero-signal { right: -120px; top: 165px; width: 390px; opacity: .14; }
+  .hero-signal { right: 0; top: 165px; width: min(390px, 100vw); opacity: .14; }
   .dashboard-controls { width: calc(100% - 40px); grid-template-columns: 1fr; gap: 0; }
   .settings-panel, .section-block { width: 100%; }
   .control-panel { grid-template-columns: 1fr; }
