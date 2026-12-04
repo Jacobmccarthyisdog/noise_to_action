@@ -333,30 +333,32 @@ function Heatmap({ summary }) {
   const dollarNegatives = summary.map((row) => Number(row["Dollar Change"])).filter((value) => value < 0);
   const volatilityValues = summary.map((row) => Number(row.Volatility)).filter(Number.isFinite);
 
+  const scoreFor = (metric, row) => {
+    const value = Number(row[metric.key]);
+    if (metric.key === "Volatility") {
+      return 1 - normalize(value, Math.min(...volatilityValues), Math.max(...volatilityValues));
+    }
+    if (metric.key === "Dollar Change") {
+      return signedScore(value, Math.max(...dollarPositives, 0), Math.min(...dollarNegatives, 0));
+    }
+    return signedScore(value, Math.max(...positives, 0), Math.min(...negatives, 0));
+  };
+
   return (
-    <div className="heatmap" style={{ "--columns": summary.length }}>
+    <div className="heatmap">
       <div className="heatmap-row header">
-        <div />
-        {summary.map((row) => (
-          <div key={row.Portfolio}>{row.Portfolio}</div>
-        ))}
+        <div>Portfolio</div>
+        {rows.map((metric) => <div key={metric.key}>{metric.label}</div>)}
       </div>
-      {rows.map((metric) => (
-        <div className="heatmap-row" key={metric.key}>
-          <div className="heat-label">{metric.label}</div>
-          {summary.map((row) => {
-            const value = Number(row[metric.key]);
-            let score;
-            if (metric.key === "Volatility") {
-              score = 1 - normalize(value, Math.min(...volatilityValues), Math.max(...volatilityValues));
-            } else if (metric.key === "Dollar Change") {
-              score = signedScore(value, Math.max(...dollarPositives, 0), Math.min(...dollarNegatives, 0));
-            } else {
-              score = signedScore(value, Math.max(...positives, 0), Math.min(...negatives, 0));
-            }
+      {summary.map((row) => (
+        <div className="heatmap-row" key={row.Portfolio}>
+          <div className="heat-label">{row.Portfolio}</div>
+          {rows.map((metric) => {
+            const score = scoreFor(metric, row);
             return (
-              <div className="heat-cell" style={{ background: heatColor(score) }} key={`${metric.key}-${row.Portfolio}`}>
-                {metric.format(value)}
+              <div className="heat-cell" style={{ "--heat-color": heatColor(score), "--heat-size": `${14 + Math.round(score * 16)}px` }} key={metric.key}>
+                <span className="heat-mobile-label">{metric.label}</span>
+                <span className="heat-value">{metric.format(Number(row[metric.key]))}</span>
               </div>
             );
           })}
@@ -769,7 +771,7 @@ export default function DashboardPage() {
             tone={averageAlpha >= 0 ? "positive" : "negative"}
           />
           <MetricCard
-            label="Softest portfolio"
+            label="Lowest return"
             value={bottomPortfolio?.Portfolio || "-"}
             sub={bottomPortfolio ? `${pct(bottomPortfolio.Return)} / max drawdown ${pct(bottomPortfolio["Max Drawdown"])}` : "-"}
           />
@@ -791,10 +793,7 @@ export default function DashboardPage() {
 
       <section className="section-block" id="heatmap">
         <h2>Portfolio heatmap</h2>
-        <p className="small-note">
-          Darker blue cells indicate stronger relative performance. Softer blue cells indicate weaker relative
-          performance. Lower volatility is rewarded.
-        </p>
+        <p className="small-note">Larger, deeper blue marks stronger results. Lower volatility earns a stronger mark.</p>
         <Heatmap summary={summary} />
       </section>
 
