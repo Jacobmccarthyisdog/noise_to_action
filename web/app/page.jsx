@@ -641,7 +641,6 @@ export default function DashboardPage() {
       </section>
 
       <nav className="utility-nav" aria-label="Dashboard sections">
-        <span className="dashboard-wordmark">Jacob McCarthy</span>
         <a className={activeSection === "ranking" ? "active" : ""} href="#ranking" aria-current={activeSection === "ranking" ? "page" : undefined}>Portfolio Leaderboard</a>
         <a className={activeSection === "heatmap" ? "active" : ""} href="#heatmap" aria-current={activeSection === "heatmap" ? "page" : undefined}>Portfolio Heatmap</a>
         <a className={activeSection === "controls" ? "active" : ""} href="#controls" aria-current={activeSection === "controls" ? "page" : undefined}>Settings</a>

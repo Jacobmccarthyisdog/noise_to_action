@@ -66,15 +66,6 @@ p { color: var(--ink-soft); }
   box-shadow: none;
 }
 
-.dashboard-wordmark {
-  flex: 1 0 auto;
-  color: var(--ink);
-  font-size: .84rem;
-  font-weight: 850;
-  letter-spacing: .07em;
-  text-transform: uppercase;
-}
-
 .utility-nav a,
 .utility-nav a.active,
 .utility-nav a:hover {
@@ -522,7 +513,6 @@ tbody tr:hover td { background: #eaf5fb; }
 
 @media (max-width: 650px) {
   .utility-nav { flex-wrap: wrap; gap: 6px 16px; padding-inline: 20px; }
-  .dashboard-wordmark { flex-basis: 100%; }
   .utility-nav a { font-size: .76rem; }
   .hero { min-height: 430px; }
   .hero-content { width: calc(100% - 40px); min-height: 430px; padding: 46px 0; }
