@@ -1,6 +1,7 @@
 import Script from 'next/script';
 import './globals.css';
 import './harbor-detail-cards.css';
+import './ticker-carousel.css';
 import './portfolio-theme.css';
 
 export const metadata = {

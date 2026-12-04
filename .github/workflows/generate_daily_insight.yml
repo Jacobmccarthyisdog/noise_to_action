@@ -46,7 +46,7 @@ jobs:
           from zoneinfo import ZoneInfo
           import os
 
-          now = datetime.now(ZoneInfo("America/New_York"))
+          now = datetime.now(ZoneInfo("America/Chicago"))
           today = now.date()
 
           def observed_new_year(year):
@@ -134,7 +134,7 @@ jobs:
           with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
               output.write(f"should_run={'true' if should_run else 'false'}\n")
 
-          print(f"now_et={now.isoformat()}")
+          print(f"now_ct={now.isoformat()}")
           print(f"is_weekday={is_weekday} is_holiday={is_holiday}")
           print(f"should_run={should_run}")
           PY
