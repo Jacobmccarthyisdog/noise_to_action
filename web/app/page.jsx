@@ -21,30 +21,25 @@ const FALLBACK_DATA = {
   portfolio_history: [],
   benchmark_history: [],
   daily_insight: {
-    headline: "Signal ledger ready for exported data",
-    summary:
-      "Run the Python export job to populate portfolio history, holdings, benchmark routes, and daily commentary for this field ledger.",
-    takeaways: [
-      "The dashboard reads from /data/dashboard.json.",
-      "The Python analytics layer remains the source of truth.",
-      "Use the controls to compare fixed portfolios against the selected benchmark route.",
-    ],
+    headline: "Portfolio data is updating",
+    summary: "The latest figures are temporarily unavailable. Please check back shortly.",
+    takeaways: [],
   },
 };
 
 const COLORS = {
-  ink: "#11110E",
-  sky: "#67B7E8",
-  mustard: "#D9AA43",
-  flame: "#F15A2B",
-  teal: "#00866E",
-  pine: "#00866E",
-  slate: "#263241",
-  stone: "#BDB49F",
-  spy: "#263241",
-  dia: "#00866E",
-  randomA: "#D9AA43",
-  randomB: "#67B7E8",
+  ink: "#071a45",
+  sky: "#9bdeff",
+  mustard: "#8fa7c0",
+  flame: "#1688d3",
+  teal: "#1769a6",
+  pine: "#1769a6",
+  slate: "#344967",
+  stone: "#b7cad8",
+  spy: "#071a45",
+  dia: "#38adf4",
+  randomA: "#607ea3",
+  randomB: "#9bb5d3",
 };
 
 function toNumber(value) {
@@ -97,17 +92,17 @@ function lineStyle(name) {
   if (upper === "RANDOM B") return COLORS.randomB;
   if (upper.includes("GOOGLE")) {
     const googlePalette = {
-      10: "#00715E",
-      50: "#2E9B7F",
-      100: "#72BCA9",
+      10: "#0860a8",
+      50: "#2189ce",
+      100: "#67bced",
     };
     return googlePalette[Number(upper.match(/\d+/)?.[0])] || COLORS.teal;
   }
   if (upper.includes("OPENAI")) {
     const openAiPalette = {
-      10: "#A93C20",
-      50: "#F15A2B",
-      100: "#F28B68",
+      10: "#173c76",
+      50: "#35629c",
+      100: "#7194c8",
     };
     return openAiPalette[Number(upper.match(/\d+/)?.[0])] || COLORS.flame;
   }
@@ -263,7 +258,12 @@ function cleanInsightHeadline(headline, benchmark) {
     return benchmark ? `Portfolios lead ${benchmark} YTD` : "Portfolios lead benchmark YTD";
   }
 
-  return headline.replace(/^Portfolio /, "Portfolios ");
+  return headline.replace(/^Portfolio outperforms\b/i, "Portfolios outperform");
+}
+
+function leadSentence(text) {
+  const value = String(text || "").trim();
+  return value.match(/^.*?[.!?](?=\s|$)/)?.[0] || value;
 }
 
 function TrendChart({ series, compact = false }) {
@@ -374,7 +374,6 @@ function PortfolioDetailPanel({ row, holdings, trendSeries, benchmark }) {
     <div className="leaderboard-detail">
       <div className="detail-summary compact-detail-summary">
         <div>
-          <div className="section-label">Selected portfolio</div>
           <h3>{row.Portfolio}</h3>
         </div>
         <div className="legend compact-legend">
@@ -467,6 +466,45 @@ function RankingBars({ summary, holdings, trendSeries, benchmark, openPortfolio,
           </div>
         );
       })}
+    </div>
+  );
+}
+
+function HeroSignal({ series, summary, benchmark }) {
+  const names = [...new Set([
+    benchmark,
+    summary.find((row) => row.Portfolio.startsWith("OpenAI"))?.Portfolio,
+    summary[0]?.Portfolio,
+  ].filter(Boolean))];
+  const lines = names.map((name) => ({
+    name,
+    points: series.filter((point) => point.name === name).sort((a, b) => String(a.Date).localeCompare(String(b.Date))),
+  })).filter((line) => line.points.length > 1);
+  if (!lines.length) return null;
+
+  const dates = [...new Set(lines.flatMap((line) => line.points.map((point) => point.Date)))].sort();
+  const values = lines.flatMap((line) => line.points.map((point) => point.value)).filter(Number.isFinite);
+  const min = Math.min(0, ...values);
+  const max = Math.max(0, ...values);
+  const xFor = (date) => 12 + (dates.indexOf(date) / Math.max(1, dates.length - 1)) * 556;
+  const yFor = (value) => 272 - normalize(value, min, max) * 242;
+
+  return (
+    <div className="hero-signal" aria-hidden="true">
+      <svg viewBox="0 0 580 300" preserveAspectRatio="xMidYMid meet">
+        {lines.map((line, index) => {
+          const path = line.points.map((point, pointIndex) =>
+            `${pointIndex === 0 ? "M" : "L"} ${xFor(point.Date).toFixed(1)} ${yFor(point.value).toFixed(1)}`
+          ).join(" ");
+          const last = line.points[line.points.length - 1];
+          return (
+            <g className={`hero-signal-series hero-signal-series-${index}`} key={line.name}>
+              <path d={path} pathLength={1} fill="none" stroke={lineStyle(line.name)} strokeWidth={index === 0 ? 3 : 4} strokeLinecap="round" strokeLinejoin="round" />
+              <circle cx={xFor(last.Date)} cy={yFor(last.value)} r={index === 0 ? 5 : 7} fill={lineStyle(line.name)} />
+            </g>
+          );
+        })}
+      </svg>
     </div>
   );
 }
@@ -574,6 +612,9 @@ export default function DashboardPage() {
         takeaways: [],
       }
     : data.daily_insight || FALLBACK_DATA.daily_insight;
+  const takeaways = insight.takeaways || [];
+  const specificTakeaways = takeaways.filter((item) => !/average|alpha/i.test(item));
+  const visibleTakeaways = (specificTakeaways.length ? specificTakeaways : takeaways).slice(0, 2);
 
   function togglePortfolio(name) {
     setSelected((current) => {
@@ -591,21 +632,23 @@ export default function DashboardPage() {
         <div className="hero-content">
           <h1>From Noise to Action</h1>
           <p>
-            A dashboard for Jacob&apos;s 2026 AI portfolio experiment: 8 fixed portfolios,
-            with the only goal to beat the market in 2026.
+            Six model-derived portfolios, two random controls, and two market benchmarks in one live experiment.
           </p>
         </div>
+        <HeroSignal series={trendSeries} summary={summary} benchmark={benchmark} />
       </section>
 
       <nav className="utility-nav" aria-label="Dashboard sections">
+        <span className="dashboard-wordmark">Jacob McCarthy</span>
         <a className={activeSection === "ranking" ? "active" : ""} href="#ranking" aria-current={activeSection === "ranking" ? "page" : undefined}>Portfolio Leaderboard</a>
         <a className={activeSection === "heatmap" ? "active" : ""} href="#heatmap" aria-current={activeSection === "heatmap" ? "page" : undefined}>Portfolio Heatmap</a>
         <a className={activeSection === "controls" ? "active" : ""} href="#controls" aria-current={activeSection === "controls" ? "page" : undefined}>Settings</a>
       </nav>
 
+      <div className="dashboard-controls">
       <details className="settings-panel" id="controls">
         <summary>
-          <span>Dashboard Settings</span>
+          <span>Compare portfolios</span>
           <small>{selected.length} selected · {benchmark}</small>
         </summary>
         <section className="control-panel">
@@ -617,6 +660,7 @@ export default function DashboardPage() {
                   className={selected.includes(name) ? "chip active" : "chip"}
                   key={name}
                   onClick={() => togglePortfolio(name)}
+                  aria-pressed={selected.includes(name)}
                   type="button"
                 >
                   {name}
@@ -645,12 +689,11 @@ export default function DashboardPage() {
 
       <details className="settings-panel about-panel">
         <summary>
-          <span>About</span>
-          <small>Method · 2026 route</small>
+          <span>How the experiment works</span>
         </summary>
         <section className="about-content">
           <p>
-            This ledger tracks a controlled 2026 test: give AI systems the same portfolio
+            This experiment tracks a controlled 2026 test: give AI systems the same portfolio
             brief, keep the portfolios fixed, compare them against SPY and DIA, and inspect what
             still holds up by December 31.
           </p>
@@ -671,11 +714,9 @@ export default function DashboardPage() {
               </p>
             </div>
           </div>
-          <p className="about-note">
-            Track the route. Do not treat the ledger as investment advice.
-          </p>
         </section>
       </details>
+      </div>
 
       {summary.length > 0 && (
         <section className="ticker-shell" aria-label="Portfolio performance ticker">
@@ -703,19 +744,17 @@ export default function DashboardPage() {
       )}
 
       <section className="ai-card">
-        <div className="ai-kicker">Daily dispatch</div>
         <h2>{cleanInsightHeadline(insight.headline, benchmark)}</h2>
-        <p>{insight.summary || insight.insight_text}</p>
+        <p>{leadSentence(insight.summary || insight.insight_text)}</p>
         <div className="takeaways">
-          {(insight.takeaways || []).slice(0, 5).map((item) => (
+          {visibleTakeaways.map((item) => (
             <div className="takeaway-item" key={item}>{item}</div>
           ))}
         </div>
       </section>
 
       <section className="section-block" id="readout">
-        <div className="section-label">Field readout</div>
-        <h2>Benchmark-relative field readout</h2>
+        <h2>How the portfolios compare.</h2>
         <div className="metric-grid">
           <MetricCard
             label="Best portfolio"
@@ -738,7 +777,6 @@ export default function DashboardPage() {
       </section>
 
       <section className="section-block" id="ranking">
-        <div className="section-label">Portfolio leaderboard</div>
         <h2>Total return by portfolio</h2>
         <p className="small-note">Click a row to inspect its return path and portfolio composition.</p>
         <RankingBars
@@ -752,7 +790,6 @@ export default function DashboardPage() {
       </section>
 
       <section className="section-block" id="heatmap">
-        <div className="section-label">Signal map</div>
         <h2>Portfolio heatmap</h2>
         <p className="small-note">
           Darker blue cells indicate stronger relative performance. Softer blue cells indicate weaker relative
@@ -763,11 +800,11 @@ export default function DashboardPage() {
 
       <footer className="site-footer">
         <div>
-          <b>Field data</b>
+          <b>Market data</b>
           Daily close prices are pulled from Yahoo Finance through the Python export job.
         </div>
         <div>
-          <b>Methodology</b>
+          <b>Method</b>
           Portfolios are fixed for the 2026 study and compared against SPY, DIA, and random controls.
         </div>
         <div>

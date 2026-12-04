@@ -1,12 +1,11 @@
 import Script from 'next/script';
 import './globals.css';
-import './harbor-refresh.css';
 import './harbor-detail-cards.css';
-import './harbor-lava.css';
+import './portfolio-theme.css';
 
 export const metadata = {
-  title: 'From Noise to Action | Alpine Ops Signal Ledger',
-  description: 'Alpine Ops-styled benchmark-relative portfolio field ledger',
+  title: 'Noise to Action | Jacob McCarthy',
+  description: 'A live portfolio experiment tracking repeated AI picks against random controls and market benchmarks.',
 };
 
 export default function RootLayout({ children }) {
