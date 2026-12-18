@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "as_of_date": "2026-12-18",
-  "generated_at": "2026-12-18T19:22:50.101882+00:00",
+  "generated_at": "2026-12-18T23:59:43.499393+00:00",
   "period": "YTD",
   "benchmark": "SPY",
   "model": "gpt-4o-mini",
@@ -12,57 +12,57 @@
     "as_of_date": "2026-12-18",
     "period": "YTD",
     "benchmark": "SPY",
-    "benchmark_return": 0.07105756140760788,
+    "benchmark_return": 0.07344827468180415,
     "portfolio_count": 8,
-    "avg_portfolio_return": 0.06967037556447644,
-    "avg_alpha": -0.0013871858431314388,
+    "avg_portfolio_return": 0.07484243082773331,
+    "avg_alpha": 0.0013941561459291651,
     "top_portfolio": {
       "name": "Random A",
-      "return": 0.5196825541969532,
-      "dollar_change": 519.6825541969531,
-      "current_value": 1519.682554196953,
+      "return": 0.5245245478320784,
+      "dollar_change": 524.5245478320783,
+      "current_value": 1524.5245478320783,
       "max_drawdown": -0.1459451122224198
     },
     "bottom_portfolio": {
       "name": "Google 50",
-      "return": -0.03393201227212017,
-      "dollar_change": -33.93201227212012,
-      "current_value": 966.0679877278799,
+      "return": -0.029089553728594342,
+      "dollar_change": -29.089553728594296,
+      "current_value": 970.9104462714057,
       "max_drawdown": -0.31728507375049575
     },
     "most_volatile": {
       "name": "Random B",
-      "return": 0.041454654910175526,
-      "dollar_change": 41.45465491017558,
-      "current_value": 1041.4546549101756,
+      "return": 0.042830265062583806,
+      "dollar_change": 42.83026506258375,
+      "current_value": 1042.8302650625837,
       "max_drawdown": -0.2580542079421775,
-      "volatility": 0.02198455834758713
+      "volatility": 0.021990014984701857
     },
     "top_holding": {
       "ticker": "PANW",
       "portfolio": "Random A",
-      "return": 2.1451184052224357,
-      "dollar_change": 442.06600094823955,
-      "current_value": 648.1460009482396
+      "return": 2.1495121712920047,
+      "dollar_change": 442.97146825985635,
+      "current_value": 649.0514682598564
     },
     "bottom_holding": {
       "ticker": "ALB",
       "portfolio": "Random B",
-      "return": -0.48360811278476523,
-      "dollar_change": -65.2870952259433,
-      "current_value": 69.7129047740567
+      "return": -0.48057259075581427,
+      "dollar_change": -64.87729975203493,
+      "current_value": 70.12270024796507
     },
     "generated_from": "build_ytd_metrics_snapshot_v1"
   },
-  "headline": "Portfolio Underperformance Relative to SPY",
-  "summary": "As of December 18, 2026, the average portfolio return is 6.97%, slightly trailing the SPY benchmark return of 7.11%. This underperformance indicates that the portfolios are not absorbing market stress and macro uncertainty as effectively as the broader market. The top-performing portfolio, 'Random A', has significantly outperformed with a return of 51.97%, while the weakest portfolio, 'Google 50', has declined by 3.39%. The average alpha of -0.0014 further highlights the relative underperformance against SPY. Monitoring these metrics is crucial for understanding how well the portfolios are navigating current market conditions. Note: Updated 30 minutes before and after market close.",
-  "insight_text": "As of December 18, 2026, the average portfolio return is 6.97%, slightly trailing the SPY benchmark return of 7.11%. This underperformance indicates that the portfolios are not absorbing market stress and macro uncertainty as effectively as the broader market. The top-performing portfolio, 'Random A', has significantly outperformed with a return of 51.97%, while the weakest portfolio, 'Google 50', has declined by 3.39%. The average alpha of -0.0014 further highlights the relative underperformance against SPY. Monitoring these metrics is crucial for understanding how well the portfolios are navigating current market conditions. Note: Updated 30 minutes before and after market close.",
+  "headline": "Portfolio Outperformance vs. SPY",
+  "summary": "As of December 18, 2026, the portfolio set is outperforming SPY with an average return of 7.48% compared to SPY's 7.34%. This outperformance indicates that the portfolio is not only gaining in absolute terms but is also generating positive alpha of 0.14%. The top portfolio, 'Random A', has delivered an impressive return of 52.45%, significantly contributing to the overall performance. In contrast, the weakest portfolio, 'Google 50', has seen a slight decline of 2.91%. Such relative performance against a broad benchmark like SPY is particularly noteworthy during periods of market stress or uncertainty. Note: Updated 30 minutes before and after market close.",
+  "insight_text": "As of December 18, 2026, the portfolio set is outperforming SPY with an average return of 7.48% compared to SPY's 7.34%. This outperformance indicates that the portfolio is not only gaining in absolute terms but is also generating positive alpha of 0.14%. The top portfolio, 'Random A', has delivered an impressive return of 52.45%, significantly contributing to the overall performance. In contrast, the weakest portfolio, 'Google 50', has seen a slight decline of 2.91%. Such relative performance against a broad benchmark like SPY is particularly noteworthy during periods of market stress or uncertainty. Note: Updated 30 minutes before and after market close.",
   "takeaways": [
-    "Average portfolio return is 6.97%, below SPY's 7.11%.",
-    "Top portfolio 'Random A' shows a strong return of 51.97%.",
-    "Weakest portfolio 'Google 50' has a return of -3.39%.",
-    "Average alpha is -0.0014, indicating underperformance.",
-    "Current market conditions are affecting portfolio performance relative to SPY."
+    "Average portfolio return is 7.48%, outperforming SPY's 7.34%.",
+    "Current average alpha is 0.14%, indicating positive relative performance.",
+    "Top portfolio 'Random A' achieved a return of 52.45%.",
+    "Weakest portfolio 'Google 50' recorded a return of -2.91%.",
+    "Most volatile portfolio is 'Random B' with a return of 4.28%."
   ],
   "update_note": "Updated 30 minutes before and after market close."
 }
