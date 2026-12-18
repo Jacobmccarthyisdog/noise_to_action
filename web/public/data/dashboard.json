@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T19:28:11.398080+00:00",
+  "generated_at": "2026-12-18T00:00:25.421269+00:00",
   "as_of_date": "2026-12-17",
   "start_date": "2026-02-05",
   "benchmarks": {
@@ -233,90 +233,90 @@
     {
       "Portfolio": "Random A",
       "Start Value": 1000.0,
-      "Current Value": 1474.5311209881263,
-      "Dollar Change": 474.5311209881263,
-      "Return": 0.4745311209881262,
+      "Current Value": 1485.4403266960164,
+      "Dollar Change": 485.4403266960164,
+      "Return": 0.48544032669601633,
       "High Value": 1523.7064376182693,
       "Low Value": 999.9515022845969,
       "Max Drawdown": -0.1459451122224198,
-      "Volatility": 0.014979331151049007
+      "Volatility": 0.015006828749290265
     },
     {
       "Portfolio": "Random B",
       "Start Value": 1000.0,
-      "Current Value": 1021.2093143141594,
-      "Dollar Change": 21.20931431415943,
-      "Return": 0.0212093143141594,
+      "Current Value": 1021.8506325084775,
+      "Dollar Change": 21.850632508477474,
+      "Return": 0.02185063250847752,
       "High Value": 1221.7211090641674,
       "Low Value": 906.450835938375,
       "Max Drawdown": -0.2580542079421775,
-      "Volatility": 0.021993629279087223
+      "Volatility": 0.021998159853550674
     },
     {
       "Portfolio": "OpenAI 10",
       "Start Value": 1000.0,
-      "Current Value": 1018.271508537348,
-      "Dollar Change": 18.27150853734804,
-      "Return": 0.018271508537347936,
+      "Current Value": 1021.5683430704879,
+      "Dollar Change": 21.568343070487913,
+      "Return": 0.021568343070487828,
       "High Value": 1367.7102801215037,
       "Low Value": 936.638064220725,
       "Max Drawdown": -0.3151780184488219,
-      "Volatility": 0.02089133438476392
+      "Volatility": 0.020941434944138103
     },
     {
       "Portfolio": "OpenAI 50",
       "Start Value": 1000.0,
-      "Current Value": 1004.8128997076702,
-      "Dollar Change": 4.812899707670226,
-      "Return": 0.004812899707670182,
+      "Current Value": 1007.2168092108939,
+      "Dollar Change": 7.216809210893871,
+      "Return": 0.00721680921089396,
       "High Value": 1325.5893403717782,
       "Low Value": 932.243226624452,
       "Max Drawdown": -0.2967330090607151,
-      "Volatility": 0.019690061785388395
+      "Volatility": 0.019726875079112503
     },
     {
       "Portfolio": "OpenAI 100",
       "Start Value": 1000.0,
-      "Current Value": 1002.406049390425,
-      "Dollar Change": 2.4060493904249824,
-      "Return": 0.0024060493904249913,
+      "Current Value": 1004.9172051196637,
+      "Dollar Change": 4.917205119663663,
+      "Return": 0.004917205119663759,
       "High Value": 1328.11966445002,
       "Low Value": 928.9765492100682,
       "Max Drawdown": -0.3005324941147066,
-      "Volatility": 0.019912197200913577
+      "Volatility": 0.019950714590095887
     },
     {
       "Portfolio": "Google 10",
       "Start Value": 999.9999999999999,
-      "Current Value": 969.5424154696773,
-      "Dollar Change": -30.457584530322606,
-      "Return": -0.030457584530322657,
+      "Current Value": 970.3430074219341,
+      "Dollar Change": -29.656992578065797,
+      "Return": -0.029656992578065755,
       "High Value": 1309.8846000537878,
       "Low Value": 916.2447452092813,
       "Max Drawdown": -0.3005149116405693,
-      "Volatility": 0.018044197292548716
+      "Volatility": 0.01805649723875041
     },
     {
       "Portfolio": "Google 100",
       "Start Value": 1000.0,
-      "Current Value": 955.9107781633616,
-      "Dollar Change": -44.089221836638444,
-      "Return": -0.04408922183663844,
+      "Current Value": 956.6797107368811,
+      "Dollar Change": -43.320289263118866,
+      "Return": -0.043320289263118816,
       "High Value": 1316.9480179765285,
       "Low Value": 900.8527900283283,
       "Max Drawdown": -0.3159541775897309,
-      "Volatility": 0.01862947755509148
+      "Volatility": 0.018641707912472712
     },
     {
       "Portfolio": "Google 50",
       "Start Value": 1000.0,
-      "Current Value": 953.6506391329294,
-      "Dollar Change": -46.34936086707057,
-      "Return": -0.04634936086707053,
+      "Current Value": 954.4362706490083,
+      "Dollar Change": -45.56372935099171,
+      "Return": -0.04556372935099173,
       "High Value": 1316.6371920602803,
       "Low Value": 898.8878634747887,
       "Max Drawdown": -0.31728507375049575,
-      "Volatility": 0.01865790436753843
+      "Volatility": 0.01867041184906291
     }
   ],
   "holdings": [
@@ -325,400 +325,400 @@
       "Ticker": "NVDA",
       "Initial Investment": 369.7,
       "Shares": 2.15091918488169,
-      "Current Price": 137.66000366210938,
-      "Current Value": 296.09554286771476,
-      "Dollar Change": -73.60445713228523,
-      "Return": -0.1990923914857594
+      "Current Price": 137.77000427246094,
+      "Current Value": 296.33214529086865,
+      "Dollar Change": -73.36785470913134,
+      "Return": -0.1984524065705473
     },
     {
       "Portfolio": "Google 10",
       "Ticker": "MSFT",
       "Initial Investment": 226.67,
       "Shares": 0.5757868068902575,
-      "Current Price": 439.3599853515625,
-      "Current Value": 252.97768304092648,
-      "Dollar Change": 26.30768304092649,
-      "Return": 0.11606160074525307
+      "Current Price": 439.20001220703125,
+      "Current Value": 252.88557261484866,
+      "Dollar Change": 26.215572614848668,
+      "Return": 0.11565523719437354
     },
     {
       "Portfolio": "Google 10",
       "Ticker": "AMZN",
       "Initial Investment": 142.42,
       "Shares": 0.6395437533729125,
-      "Current Price": 259.0799865722656,
-      "Current Value": 165.69298703623053,
-      "Dollar Change": 23.272987036230546,
-      "Return": 0.1634109467506708
+      "Current Price": 259.42999267578125,
+      "Current Value": 165.91683125337633,
+      "Dollar Change": 23.496831253376342,
+      "Return": 0.16498266573077047
     },
     {
       "Portfolio": "Google 10",
       "Ticker": "LLY",
       "Initial Investment": 115.76,
       "Shares": 0.11339680748665372,
-      "Current Price": 1323.3199462890625,
-      "Current Value": 150.06025719258977,
-      "Dollar Change": 34.30025719258977,
-      "Return": 0.2963049170057859
+      "Current Price": 1325.0,
+      "Current Value": 150.25076991981618,
+      "Dollar Change": 34.490769919816174,
+      "Return": 0.2979506731152053
     },
     {
       "Portfolio": "Google 10",
       "Ticker": "IBIT",
       "Initial Investment": 145.45,
       "Shares": 4.029086042878044,
-      "Current Price": 25.989999771118164,
-      "Current Value": 104.71594533221574,
-      "Dollar Change": -40.73405466778425,
-      "Return": -0.28005537757156584
+      "Current Price": 26.049999237060547,
+      "Current Value": 104.95768834302433,
+      "Dollar Change": -40.49231165697566,
+      "Return": -0.27839334243365876
     },
     {
       "Portfolio": "Google 100",
       "Ticker": "NVDA",
       "Initial Investment": 368.47,
       "Shares": 2.1437630296276886,
-      "Current Price": 137.66000366210938,
-      "Current Value": 295.1104265092423,
-      "Dollar Change": -73.35957349075773,
-      "Return": -0.1990923914857593
+      "Current Price": 137.77000427246094,
+      "Current Value": 295.34624175095047,
+      "Dollar Change": -73.12375824904956,
+      "Return": -0.1984524065705473
     },
     {
       "Portfolio": "Google 100",
       "Ticker": "MSFT",
       "Initial Investment": 242.71,
       "Shares": 0.6165315917427733,
-      "Current Price": 439.3599853515625,
-      "Current Value": 270.8793111168804,
-      "Dollar Change": 28.16931111688038,
-      "Return": 0.11606160074525307
+      "Current Price": 439.20001220703125,
+      "Current Value": 270.78068261944645,
+      "Dollar Change": 28.070682619446444,
+      "Return": 0.11565523719437376
     },
     {
       "Portfolio": "Google 100",
       "Ticker": "AMZN",
       "Initial Investment": 146.29,
       "Shares": 0.656922171611595,
-      "Current Price": 259.0799865722656,
-      "Current Value": 170.19538740015562,
-      "Dollar Change": 23.905387400155632,
-      "Return": 0.1634109467506708
+      "Current Price": 259.42999267578125,
+      "Current Value": 170.42531416975442,
+      "Dollar Change": 24.135314169754423,
+      "Return": 0.16498266573077047
     },
     {
       "Portfolio": "Google 100",
       "Ticker": "IBIT",
       "Initial Investment": 164.25,
       "Shares": 4.549861688158947,
-      "Current Price": 25.989999771118164,
-      "Current Value": 118.25090423387033,
-      "Dollar Change": -45.99909576612967,
-      "Return": -0.28005537757156573
+      "Current Price": 26.049999237060547,
+      "Current Value": 118.52389350527157,
+      "Dollar Change": -45.72610649472843,
+      "Return": -0.27839334243365865
     },
     {
       "Portfolio": "Google 100",
       "Ticker": "LLY",
       "Initial Investment": 78.28,
       "Shares": 0.07668194618223266,
-      "Current Price": 1323.3199462890625,
-      "Current Value": 101.47474890321291,
-      "Dollar Change": 23.19474890321291,
-      "Return": 0.2963049170057859
+      "Current Price": 1325.0,
+      "Current Value": 101.60357869145828,
+      "Dollar Change": 23.32357869145828,
+      "Return": 0.2979506731152055
     },
     {
       "Portfolio": "Google 50",
       "Ticker": "NVDA",
       "Initial Investment": 369.62,
       "Shares": 2.15045374388956,
-      "Current Price": 137.66000366210938,
-      "Current Value": 296.03147025903365,
-      "Dollar Change": -73.58852974096635,
-      "Return": -0.1990923914857593
+      "Current Price": 137.77000427246094,
+      "Current Value": 296.2680214833943,
+      "Dollar Change": -73.3519785166057,
+      "Return": -0.1984524065705473
     },
     {
       "Portfolio": "Google 50",
       "Ticker": "MSFT",
       "Initial Investment": 234.09,
       "Shares": 0.5946350801823814,
-      "Current Price": 439.3599853515625,
-      "Current Value": 261.2588601184563,
-      "Dollar Change": 27.16886011845631,
-      "Return": 0.11606160074525307
+      "Current Price": 439.20001220703125,
+      "Current Value": 261.1637344748309,
+      "Dollar Change": 27.0737344748309,
+      "Return": 0.11565523719437354
     },
     {
       "Portfolio": "Google 50",
       "Ticker": "AMZN",
       "Initial Investment": 145.33,
       "Shares": 0.6526112461570382,
-      "Current Price": 259.0799865722656,
-      "Current Value": 169.078512891275,
-      "Dollar Change": 23.748512891275,
-      "Return": 0.1634109467506708
+      "Current Price": 259.42999267578125,
+      "Current Value": 169.30693081065291,
+      "Dollar Change": 23.976930810652902,
+      "Return": 0.1649826657307707
     },
     {
       "Portfolio": "Google 50",
       "Ticker": "IBIT",
       "Initial Investment": 170.1,
       "Shares": 4.711911556504334,
-      "Current Price": 25.989999771118164,
-      "Current Value": 122.46258027507668,
-      "Dollar Change": -47.63741972492332,
-      "Return": -0.2800553775715656
+      "Current Price": 26.049999237060547,
+      "Current Value": 122.74529245203468,
+      "Dollar Change": -47.35470754796532,
+      "Return": -0.27839334243365854
     },
     {
       "Portfolio": "Google 50",
       "Ticker": "LLY",
       "Initial Investment": 80.86,
       "Shares": 0.07920927654950605,
-      "Current Price": 1323.3199462890625,
-      "Current Value": 104.81921558908785,
-      "Dollar Change": 23.959215589087847,
-      "Return": 0.2963049170057859
+      "Current Price": 1325.0,
+      "Current Value": 104.9522914280955,
+      "Dollar Change": 24.092291428095507,
+      "Return": 0.2979506731152053
     },
     {
       "Portfolio": "OpenAI 10",
       "Ticker": "NVDA",
       "Initial Investment": 377.75,
       "Shares": 2.1977541847147917,
-      "Current Price": 137.66000366210938,
-      "Current Value": 302.54284911625444,
-      "Dollar Change": -75.20715088374556,
-      "Return": -0.1990923914857593
+      "Current Price": 137.77000427246094,
+      "Current Value": 302.78460341797575,
+      "Dollar Change": -74.96539658202425,
+      "Return": -0.1984524065705473
     },
     {
       "Portfolio": "OpenAI 10",
       "Ticker": "MSFT",
       "Initial Investment": 231.31,
       "Shares": 0.5875733281942273,
-      "Current Price": 439.3599853515625,
-      "Current Value": 258.1562088683845,
-      "Dollar Change": 26.846208868384508,
-      "Return": 0.11606160074525307
+      "Current Price": 439.20001220703125,
+      "Current Value": 258.06221291543056,
+      "Dollar Change": 26.75221291543056,
+      "Return": 0.11565523719437354
     },
     {
       "Portfolio": "OpenAI 10",
       "Ticker": "QQQ",
       "Initial Investment": 222.27,
       "Shares": 0.37229283133675606,
-      "Current Price": 663.5549926757812,
-      "Current Value": 247.03676697090702,
-      "Dollar Change": 24.766766970907014,
-      "Return": 0.11142649467272703
+      "Current Price": 667.3900146484375,
+      "Current Value": 248.4645181593459,
+      "Dollar Change": 26.194518159345876,
+      "Return": 0.11784999396835327
     },
     {
       "Portfolio": "OpenAI 10",
       "Ticker": "SOXX",
       "Initial Investment": 85.57,
       "Shares": 0.7759574539771635,
-      "Current Price": 146.72999572753906,
-      "Current Value": 113.85623390682129,
-      "Dollar Change": 28.286233906821295,
-      "Return": 0.33056250913662844
+      "Current Price": 148.77999877929688,
+      "Current Value": 115.4469490555087,
+      "Dollar Change": 29.876949055508703,
+      "Return": 0.34915214509183956
     },
     {
       "Portfolio": "OpenAI 10",
       "Ticker": "AMZN",
       "Initial Investment": 83.1,
       "Shares": 0.373164484660083,
-      "Current Price": 259.0799865722656,
-      "Current Value": 96.67944967498073,
-      "Dollar Change": 13.579449674980737,
-      "Return": 0.1634109467506708
+      "Current Price": 259.42999267578125,
+      "Current Value": 96.81005952222702,
+      "Dollar Change": 13.710059522227027,
+      "Return": 0.16498266573077047
     },
     {
       "Portfolio": "OpenAI 100",
       "Ticker": "NVDA",
       "Initial Investment": 373.38,
       "Shares": 2.1723294705196796,
-      "Current Price": 137.66000366210938,
-      "Current Value": 299.04288286704724,
-      "Dollar Change": -74.33711713295276,
-      "Return": -0.1990923914857592
+      "Current Price": 137.77000427246094,
+      "Current Value": 299.28184043468906,
+      "Dollar Change": -74.09815956531094,
+      "Return": -0.1984524065705473
     },
     {
       "Portfolio": "OpenAI 100",
       "Ticker": "QQQ",
       "Initial Investment": 230.89,
       "Shares": 0.38673096606534213,
-      "Current Price": 663.5549926757812,
-      "Current Value": 256.6172633549859,
-      "Dollar Change": 25.727263354985894,
-      "Return": 0.1114264946727268
+      "Current Price": 667.3900146484375,
+      "Current Value": 258.1003851073531,
+      "Dollar Change": 27.21038510735309,
+      "Return": 0.11784999396835327
     },
     {
       "Portfolio": "OpenAI 100",
       "Ticker": "MSFT",
       "Initial Investment": 216.18,
       "Shares": 0.5491401240284814,
-      "Current Price": 439.3599853515625,
-      "Current Value": 241.27019684910883,
-      "Dollar Change": 25.09019684910882,
-      "Return": 0.11606160074525307
+      "Current Price": 439.20001220703125,
+      "Current Value": 241.1823491766797,
+      "Dollar Change": 25.0023491766797,
+      "Return": 0.11565523719437376
     },
     {
       "Portfolio": "OpenAI 100",
       "Ticker": "AMZN",
       "Initial Investment": 98.34,
       "Shares": 0.4416004262511741,
-      "Current Price": 259.0799865722656,
-      "Current Value": 114.40983250346098,
-      "Dollar Change": 16.069832503460972,
-      "Return": 0.1634109467506708
+      "Current Price": 259.42999267578125,
+      "Current Value": 114.56439534796398,
+      "Dollar Change": 16.224395347963977,
+      "Return": 0.16498266573077047
     },
     {
       "Portfolio": "OpenAI 100",
       "Ticker": "ARKK",
       "Initial Investment": 81.21,
       "Shares": 1.224332847251313,
-      "Current Price": 74.37999725341797,
-      "Current Value": 91.06587381582207,
-      "Dollar Change": 9.855873815822079,
-      "Return": 0.12136281019359774
+      "Current Price": 74.97000122070312,
+      "Current Value": 91.78823505297787,
+      "Dollar Change": 10.578235052977874,
+      "Return": 0.13025778910205488
     },
     {
       "Portfolio": "OpenAI 50",
       "Ticker": "NVDA",
       "Initial Investment": 367.41,
       "Shares": 2.137595936481963,
-      "Current Price": 137.66000366210938,
-      "Current Value": 294.26146444421715,
-      "Dollar Change": -73.14853555578287,
-      "Return": -0.1990923914857594
+      "Current Price": 137.77000427246094,
+      "Current Value": 294.49660130191523,
+      "Dollar Change": -72.91339869808479,
+      "Return": -0.1984524065705473
     },
     {
       "Portfolio": "OpenAI 50",
       "Ticker": "QQQ",
       "Initial Investment": 227.14,
       "Shares": 0.38044987497111965,
-      "Current Price": 663.5549926757812,
-      "Current Value": 252.44941399996318,
-      "Dollar Change": 25.309413999963198,
-      "Return": 0.11142649467272703
+      "Current Price": 667.3900146484375,
+      "Current Value": 253.90844762997176,
+      "Dollar Change": 26.768447629971774,
+      "Return": 0.11784999396835327
     },
     {
       "Portfolio": "OpenAI 50",
       "Ticker": "MSFT",
       "Initial Investment": 224.62,
       "Shares": 0.570579399848633,
-      "Current Price": 439.3599853515625,
-      "Current Value": 250.68975675939873,
-      "Dollar Change": 26.06975675939873,
-      "Return": 0.11606160074525307
+      "Current Price": 439.20001220703125,
+      "Current Value": 250.5984793786002,
+      "Dollar Change": 25.978479378600184,
+      "Return": 0.11565523719437354
     },
     {
       "Portfolio": "OpenAI 50",
       "Ticker": "AMZN",
       "Initial Investment": 110.26,
       "Shares": 0.4951277506452558,
-      "Current Price": 259.0799865722656,
-      "Current Value": 128.27769098872895,
-      "Dollar Change": 18.017690988728944,
-      "Return": 0.16341094675067058
+      "Current Price": 259.42999267578125,
+      "Current Value": 128.45098872347475,
+      "Dollar Change": 18.190988723474746,
+      "Return": 0.16498266573077047
     },
     {
       "Portfolio": "OpenAI 50",
       "Ticker": "ARKK",
       "Initial Investment": 70.57,
       "Shares": 1.0639227808216372,
-      "Current Price": 74.37999725341797,
-      "Current Value": 79.13457351536218,
-      "Dollar Change": 8.564573515362184,
-      "Return": 0.12136281019359774
+      "Current Price": 74.97000122070312,
+      "Current Value": 79.76229217693201,
+      "Dollar Change": 9.192292176932014,
+      "Return": 0.13025778910205488
     },
     {
       "Portfolio": "Random A",
       "Ticker": "PANW",
       "Initial Investment": 206.08,
       "Shares": 1.3315241604388128,
-      "Current Price": 460.3349914550781,
-      "Current Value": 612.947163017831,
-      "Dollar Change": 406.867163017831,
-      "Return": 1.9743165907309344
+      "Current Price": 465.989990234375,
+      "Current Value": 620.4769305197168,
+      "Dollar Change": 414.39693051971676,
+      "Return": 2.0108546706119794
     },
     {
       "Portfolio": "Random A",
       "Ticker": "DOC",
       "Initial Investment": 492.08,
       "Shares": 29.50119850101611,
-      "Current Price": 19.815000534057617,
-      "Current Value": 584.566264052974,
-      "Dollar Change": 92.48626405297404,
-      "Return": 0.18794965057099255
+      "Current Price": 19.920000076293945,
+      "Current Value": 587.6638763910037,
+      "Dollar Change": 95.58387639100368,
+      "Return": 0.19424458704073255
     },
     {
       "Portfolio": "Random A",
       "Ticker": "ADM",
       "Initial Investment": 246.84,
       "Shares": 3.772581367090013,
-      "Current Price": 61.849998474121094,
-      "Current Value": 233.33415179801497,
-      "Dollar Change": -13.505848201985032,
-      "Return": -0.05471499028514437
+      "Current Price": 61.720001220703125,
+      "Current Value": 232.84372658199746,
+      "Dollar Change": -13.996273418002545,
+      "Return": -0.056701804480645546
     },
     {
       "Portfolio": "Random A",
       "Ticker": "SMCI",
       "Initial Investment": 45.01,
       "Shares": 1.4589951197224482,
-      "Current Price": 24.872299194335938,
-      "Current Value": 36.28856314081271,
-      "Dollar Change": -8.721436859187286,
-      "Return": -0.19376664872666705
+      "Current Price": 25.440000534057617,
+      "Current Value": 37.11683662492654,
+      "Dollar Change": -7.893163375073456,
+      "Return": -0.17536466063260292
     },
     {
       "Portfolio": "Random A",
       "Ticker": "NRG",
       "Initial Investment": 9.99,
       "Shares": 0.0691636654053129,
-      "Current Price": 106.91999816894531,
-      "Current Value": 7.394978978493601,
-      "Dollar Change": -2.5950210215063994,
-      "Return": -0.2597618640146546
+      "Current Price": 106.11000061035156,
+      "Current Value": 7.338956578371902,
+      "Dollar Change": -2.6510434216280983,
+      "Return": -0.2653697118746845
     },
     {
       "Portfolio": "Random B",
       "Ticker": "APH",
       "Initial Investment": 420.46,
       "Shares": 6.5887331982801545,
-      "Current Price": 77.24500274658203,
-      "Current Value": 508.9467139976467,
-      "Dollar Change": 88.48671399764675,
-      "Return": 0.2104521571556075
+      "Current Price": 77.4000015258789,
+      "Current Value": 509.967959600493,
+      "Dollar Change": 89.507959600493,
+      "Return": 0.21288103410667603
     },
     {
       "Portfolio": "Random B",
       "Ticker": "AKAM",
       "Initial Investment": 180.95,
       "Shares": 1.9778118288890794,
-      "Current Price": 111.86000061035156,
-      "Current Value": 221.23803238669296,
-      "Dollar Change": 40.288032386692976,
-      "Return": 0.22264731907539637
+      "Current Price": 112.41999816894531,
+      "Current Value": 222.34560218222867,
+      "Dollar Change": 41.395602182228686,
+      "Return": 0.22876818006205402
     },
     {
       "Portfolio": "Random B",
       "Ticker": "GL",
       "Initial Investment": 117.34,
       "Shares": 0.7985029087229499,
-      "Current Price": 140.24000549316406,
-      "Current Value": 111.98205230561398,
-      "Dollar Change": -5.357947694386027,
-      "Return": -0.045661732524169274
+      "Current Price": 139.27999877929688,
+      "Current Value": 111.21548415219748,
+      "Dollar Change": -6.1245158478025274,
+      "Return": -0.052194612645325766
     },
     {
       "Portfolio": "Random B",
       "Ticker": "NRG",
       "Initial Investment": 146.25,
       "Shares": 1.0125311376903916,
-      "Current Price": 106.91999816894531,
-      "Current Value": 108.25982738785679,
-      "Dollar Change": -37.99017261214321,
-      "Return": -0.2597618640146544
+      "Current Price": 106.11000061035156,
+      "Current Value": 107.43967963832742,
+      "Dollar Change": -38.81032036167258,
+      "Return": -0.2653697118746843
     },
     {
       "Portfolio": "Random B",
       "Ticker": "ALB",
       "Initial Investment": 135.0,
       "Shares": 0.8627300849052951,
-      "Current Price": 82.04499816894531,
-      "Current Value": 70.78268823634897,
-      "Dollar Change": -64.21731176365103,
-      "Return": -0.4756837908418594
+      "Current Price": 82.16000366210938,
+      "Current Value": 70.88190693523097,
+      "Dollar Change": -64.11809306476903,
+      "Return": -0.4749488375168076
     }
   ],
   "portfolio_history": [
@@ -1815,7 +1815,7 @@
     {
       "Date": "2026-12-17",
       "Portfolio": "Google 10",
-      "Portfolio Value": 969.5424154696773
+      "Portfolio Value": 970.3430074219341
     },
     {
       "Date": "2026-02-05",
@@ -2910,7 +2910,7 @@
     {
       "Date": "2026-12-17",
       "Portfolio": "Google 100",
-      "Portfolio Value": 955.9107781633616
+      "Portfolio Value": 956.6797107368811
     },
     {
       "Date": "2026-02-05",
@@ -4005,7 +4005,7 @@
     {
       "Date": "2026-12-17",
       "Portfolio": "Google 50",
-      "Portfolio Value": 953.6506391329294
+      "Portfolio Value": 954.4362706490083
     },
     {
       "Date": "2026-02-05",
@@ -5100,7 +5100,7 @@
     {
       "Date": "2026-12-17",
       "Portfolio": "OpenAI 10",
-      "Portfolio Value": 1018.271508537348
+      "Portfolio Value": 1021.5683430704879
     },
     {
       "Date": "2026-02-05",
@@ -6195,7 +6195,7 @@
     {
       "Date": "2026-12-17",
       "Portfolio": "OpenAI 100",
-      "Portfolio Value": 1002.406049390425
+      "Portfolio Value": 1004.9172051196637
     },
     {
       "Date": "2026-02-05",
@@ -7290,7 +7290,7 @@
     {
       "Date": "2026-12-17",
       "Portfolio": "OpenAI 50",
-      "Portfolio Value": 1004.8128997076702
+      "Portfolio Value": 1007.2168092108939
     },
     {
       "Date": "2026-02-05",
@@ -8385,7 +8385,7 @@
     {
       "Date": "2026-12-17",
       "Portfolio": "Random A",
-      "Portfolio Value": 1474.5311209881263
+      "Portfolio Value": 1485.4403266960164
     },
     {
       "Date": "2026-02-05",
@@ -9480,7 +9480,7 @@
     {
       "Date": "2026-12-17",
       "Portfolio": "Random B",
-      "Portfolio Value": 1021.2093143141594
+      "Portfolio Value": 1021.8506325084775
     }
   ],
   "portfolio_cumulative_returns": [
@@ -10795,8 +10795,8 @@
     {
       "Date": "2026-12-17",
       "Portfolio": "Google 10",
-      "Portfolio Value": 969.5424154696773,
-      "Cumulative Return": -0.030457584530322657
+      "Portfolio Value": 970.3430074219341,
+      "Cumulative Return": -0.029656992578065755
     },
     {
       "Date": "2026-02-05",
@@ -12109,8 +12109,8 @@
     {
       "Date": "2026-12-17",
       "Portfolio": "Google 100",
-      "Portfolio Value": 955.9107781633616,
-      "Cumulative Return": -0.04408922183663844
+      "Portfolio Value": 956.6797107368811,
+      "Cumulative Return": -0.043320289263118816
     },
     {
       "Date": "2026-02-05",
@@ -13423,8 +13423,8 @@
     {
       "Date": "2026-12-17",
       "Portfolio": "Google 50",
-      "Portfolio Value": 953.6506391329294,
-      "Cumulative Return": -0.04634936086707053
+      "Portfolio Value": 954.4362706490083,
+      "Cumulative Return": -0.04556372935099173
     },
     {
       "Date": "2026-02-05",
@@ -14737,8 +14737,8 @@
     {
       "Date": "2026-12-17",
       "Portfolio": "OpenAI 10",
-      "Portfolio Value": 1018.271508537348,
-      "Cumulative Return": 0.018271508537347936
+      "Portfolio Value": 1021.5683430704879,
+      "Cumulative Return": 0.021568343070487828
     },
     {
       "Date": "2026-02-05",
@@ -16051,8 +16051,8 @@
     {
       "Date": "2026-12-17",
       "Portfolio": "OpenAI 100",
-      "Portfolio Value": 1002.406049390425,
-      "Cumulative Return": 0.0024060493904249913
+      "Portfolio Value": 1004.9172051196637,
+      "Cumulative Return": 0.004917205119663759
     },
     {
       "Date": "2026-02-05",
@@ -17365,8 +17365,8 @@
     {
       "Date": "2026-12-17",
       "Portfolio": "OpenAI 50",
-      "Portfolio Value": 1004.8128997076702,
-      "Cumulative Return": 0.004812899707670182
+      "Portfolio Value": 1007.2168092108939,
+      "Cumulative Return": 0.00721680921089396
     },
     {
       "Date": "2026-02-05",
@@ -18679,8 +18679,8 @@
     {
       "Date": "2026-12-17",
       "Portfolio": "Random A",
-      "Portfolio Value": 1474.5311209881263,
-      "Cumulative Return": 0.4745311209881262
+      "Portfolio Value": 1485.4403266960164,
+      "Cumulative Return": 0.48544032669601633
     },
     {
       "Date": "2026-02-05",
@@ -19993,8 +19993,8 @@
     {
       "Date": "2026-12-17",
       "Portfolio": "Random B",
-      "Portfolio Value": 1021.2093143141594,
-      "Cumulative Return": 0.0212093143141594
+      "Portfolio Value": 1021.8506325084775,
+      "Cumulative Return": 0.02185063250847752
     }
   ],
   "benchmark_history": [
@@ -21090,7 +21090,7 @@
     },
     {
       "Date": "2026-12-17",
-      "Benchmark Value": 716.2999877929688,
+      "Benchmark Value": 719.1400146484375,
       "Benchmark": "SPY"
     },
     {
@@ -22185,7 +22185,7 @@
     },
     {
       "Date": "2026-12-17",
-      "Benchmark Value": 488.7200012207031,
+      "Benchmark Value": 490.2300109863281,
       "Benchmark": "DIA"
     }
   ],
@@ -23500,9 +23500,9 @@
     },
     {
       "Date": "2026-12-17",
-      "Portfolio Value": 488.7200012207031,
+      "Portfolio Value": 490.2300109863281,
       "Portfolio": "DIA",
-      "Cumulative Return": -0.0003886245729951554
+      "Cumulative Return": 0.00269989837461182
     },
     {
       "Date": "2026-02-05",
@@ -24814,61 +24814,61 @@
     },
     {
       "Date": "2026-12-17",
-      "Portfolio Value": 716.2999877929688,
+      "Portfolio Value": 719.1400146484375,
       "Portfolio": "SPY",
-      "Cumulative Return": 0.0570821300352744
+      "Cumulative Return": 0.061273309274277654
     }
   ],
   "metrics_snapshot": {
     "as_of_date": "2026-12-17",
     "period": "YTD",
     "benchmark": "SPY",
-    "benchmark_return": 0.0570821300352744,
+    "benchmark_return": 0.061273309274277654,
     "portfolio_count": 8,
-    "avg_portfolio_return": 0.05004184071296214,
-    "avg_alpha": -0.007040289322312265,
+    "avg_portfolio_return": 0.05280653817667039,
+    "avg_alpha": -0.008466771097607267,
     "top_portfolio": {
       "name": "Random A",
-      "return": 0.4745311209881262,
-      "dollar_change": 474.5311209881263,
-      "current_value": 1474.5311209881263,
+      "return": 0.48544032669601633,
+      "dollar_change": 485.4403266960164,
+      "current_value": 1485.4403266960164,
       "max_drawdown": -0.1459451122224198
     },
     "bottom_portfolio": {
       "name": "Google 50",
-      "return": -0.04634936086707053,
-      "dollar_change": -46.34936086707057,
-      "current_value": 953.6506391329294,
+      "return": -0.04556372935099173,
+      "dollar_change": -45.56372935099171,
+      "current_value": 954.4362706490083,
       "max_drawdown": -0.31728507375049575
     },
     "most_volatile": {
       "name": "Random B",
-      "return": 0.0212093143141594,
-      "dollar_change": 21.20931431415943,
-      "current_value": 1021.2093143141594,
+      "return": 0.02185063250847752,
+      "dollar_change": 21.850632508477474,
+      "current_value": 1021.8506325084775,
       "max_drawdown": -0.2580542079421775,
-      "volatility": 0.021993629279087223
+      "volatility": 0.021998159853550674
     },
     "top_holding": {
       "ticker": "PANW",
       "portfolio": "Random A",
-      "return": 1.9743165907309344,
-      "dollar_change": 406.867163017831,
-      "current_value": 612.947163017831
+      "return": 2.0108546706119794,
+      "dollar_change": 414.39693051971676,
+      "current_value": 620.4769305197168
     },
     "bottom_holding": {
       "ticker": "ALB",
       "portfolio": "Random B",
-      "return": -0.4756837908418594,
-      "dollar_change": -64.21731176365103,
-      "current_value": 70.78268823634897
+      "return": -0.4749488375168076,
+      "dollar_change": -64.11809306476903,
+      "current_value": 70.88190693523097
     },
     "generated_from": "build_ytd_metrics_snapshot_v1"
   },
   "daily_insight": {
     "schema_version": 1,
     "as_of_date": "2026-12-17",
-    "generated_at": "2026-12-17T19:28:09.193709+00:00",
+    "generated_at": "2026-12-18T00:00:23.018604+00:00",
     "period": "YTD",
     "benchmark": "SPY",
     "model": "gpt-4o-mini",
@@ -24879,57 +24879,57 @@
       "as_of_date": "2026-12-17",
       "period": "YTD",
       "benchmark": "SPY",
-      "benchmark_return": 0.05712644587171867,
+      "benchmark_return": 0.061273309274277654,
       "portfolio_count": 8,
-      "avg_portfolio_return": 0.050064167644614674,
-      "avg_alpha": -0.0070622782271039936,
+      "avg_portfolio_return": 0.05280653817667039,
+      "avg_alpha": -0.008466771097607267,
       "top_portfolio": {
         "name": "Random A",
-        "return": 0.4745497111083594,
-        "dollar_change": 474.54971110835936,
-        "current_value": 1474.5497111083594,
+        "return": 0.48544032669601633,
+        "dollar_change": 485.4403266960164,
+        "current_value": 1485.4403266960164,
         "max_drawdown": -0.1459451122224198
       },
       "bottom_portfolio": {
         "name": "Google 50",
-        "return": -0.046338467200585653,
-        "dollar_change": -46.33846720058568,
-        "current_value": 953.6615327994143,
+        "return": -0.04556372935099173,
+        "dollar_change": -45.56372935099171,
+        "current_value": 954.4362706490083,
         "max_drawdown": -0.31728507375049575
       },
       "most_volatile": {
         "name": "Random B",
-        "return": 0.021120545161289028,
-        "dollar_change": 21.120545161288987,
-        "current_value": 1021.120545161289,
+        "return": 0.02185063250847752,
+        "dollar_change": 21.850632508477474,
+        "current_value": 1021.8506325084775,
         "max_drawdown": -0.2580542079421775,
-        "volatility": 0.02199300901859055
+        "volatility": 0.021998159853550674
       },
       "top_holding": {
         "ticker": "PANW",
         "portfolio": "Random A",
-        "return": 1.9743489282813274,
-        "dollar_change": 406.8738271402159,
-        "current_value": 612.9538271402159
+        "return": 2.0108546706119794,
+        "dollar_change": 414.39693051971676,
+        "current_value": 620.4769305197168
       },
       "bottom_holding": {
         "ticker": "ALB",
         "portfolio": "Random B",
-        "return": -0.4756837908418594,
-        "dollar_change": -64.21731176365103,
-        "current_value": 70.78268823634897
+        "return": -0.4749488375168076,
+        "dollar_change": -64.11809306476903,
+        "current_value": 70.88190693523097
       },
       "generated_from": "build_ytd_metrics_snapshot_v1"
     },
     "headline": "Portfolio Underperformance Relative to SPY",
-    "summary": "As of December 17, 2026, the portfolio's average return is 5.01%, which is below the SPY benchmark return of 5.71% year-to-date. This underperformance indicates that the portfolio is not absorbing market stress as effectively as the broader market, which is particularly relevant during periods of macro uncertainty. The average alpha of -0.007 suggests that the portfolio is lagging behind the benchmark on a risk-adjusted basis. The top portfolio, 'Random A', has significantly outperformed with a return of 47.45%, while the weakest portfolio, 'Google 50', has declined by 4.63%. The most volatile portfolio, 'Random B', shows a modest return of 2.11%, highlighting the varying performance across the portfolio set. Note: Updated 30 minutes before and after market close.",
-    "insight_text": "As of December 17, 2026, the portfolio's average return is 5.01%, which is below the SPY benchmark return of 5.71% year-to-date. This underperformance indicates that the portfolio is not absorbing market stress as effectively as the broader market, which is particularly relevant during periods of macro uncertainty. The average alpha of -0.007 suggests that the portfolio is lagging behind the benchmark on a risk-adjusted basis. The top portfolio, 'Random A', has significantly outperformed with a return of 47.45%, while the weakest portfolio, 'Google 50', has declined by 4.63%. The most volatile portfolio, 'Random B', shows a modest return of 2.11%, highlighting the varying performance across the portfolio set. Note: Updated 30 minutes before and after market close.",
+    "summary": "As of December 17, 2026, the average portfolio return is 5.28%, which is trailing behind the SPY benchmark return of 6.13% by approximately 0.85%. This underperformance indicates that the portfolios are not absorbing market stress as effectively as the broader market proxy. The top portfolio, 'Random A', has shown a significant return of 48.54%, while the weakest portfolio, 'Google 50', has declined by 4.56%. The average alpha of -0.0085 further emphasizes the relative underperformance against SPY. Monitoring these metrics is crucial during periods of macro uncertainty to assess the resilience of the portfolios. Note: Updated 30 minutes before and after market close.",
+    "insight_text": "As of December 17, 2026, the average portfolio return is 5.28%, which is trailing behind the SPY benchmark return of 6.13% by approximately 0.85%. This underperformance indicates that the portfolios are not absorbing market stress as effectively as the broader market proxy. The top portfolio, 'Random A', has shown a significant return of 48.54%, while the weakest portfolio, 'Google 50', has declined by 4.56%. The average alpha of -0.0085 further emphasizes the relative underperformance against SPY. Monitoring these metrics is crucial during periods of macro uncertainty to assess the resilience of the portfolios. Note: Updated 30 minutes before and after market close.",
     "takeaways": [
-      "Average portfolio return is 5.01%, trailing SPY's 5.71%.",
-      "Top portfolio 'Random A' returned 47.45%, contributing positively.",
-      "Weakest portfolio 'Google 50' declined by 4.63%, impacting overall performance.",
-      "Average alpha of -0.007 indicates underperformance relative to SPY.",
-      "Most volatile portfolio 'Random B' returned 2.11%, reflecting performance variability."
+      "Average portfolio return is 5.28%, trailing SPY's 6.13%.",
+      "Top portfolio, 'Random A', returned 48.54%, significantly outperforming others.",
+      "Weakest portfolio, 'Google 50', declined by 4.56%.",
+      "Average alpha of -0.0085 indicates underperformance relative to SPY.",
+      "Performance metrics highlight the need for careful monitoring in uncertain market conditions."
     ],
     "update_note": "Updated 30 minutes before and after market close."
   }
