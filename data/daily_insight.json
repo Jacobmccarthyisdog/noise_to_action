@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "as_of_date": "2026-12-23",
-  "generated_at": "2026-12-23T20:19:30.008858+00:00",
+  "as_of_date": "2026-12-22",
+  "generated_at": "2026-12-24T01:00:29.242871+00:00",
   "period": "YTD",
   "benchmark": "SPY",
   "model": "gpt-4o-mini",
@@ -9,60 +9,60 @@
   "status": "success",
   "source": "openai",
   "payload": {
-    "as_of_date": "2026-12-23",
+    "as_of_date": "2026-12-22",
     "period": "YTD",
     "benchmark": "SPY",
-    "benchmark_return": 0.08196331045062899,
+    "benchmark_return": 0.07538150801026755,
     "portfolio_count": 8,
-    "avg_portfolio_return": 0.08254650399630854,
-    "avg_alpha": 0.0005831935456795528,
+    "avg_portfolio_return": 0.07138214383364602,
+    "avg_alpha": -0.003999364176621528,
     "top_portfolio": {
       "name": "Random A",
-      "return": 0.5489267199713965,
-      "dollar_change": 548.9267199713966,
-      "current_value": 1548.9267199713966,
+      "return": 0.5383322791036151,
+      "dollar_change": 538.3322791036151,
+      "current_value": 1538.332279103615,
       "max_drawdown": -0.1459451122224198
     },
     "bottom_portfolio": {
       "name": "Google 50",
-      "return": -0.017788694021155682,
-      "dollar_change": -17.78869402115572,
-      "current_value": 982.2113059788443,
+      "return": -0.028921176050465847,
+      "dollar_change": -28.921176050465874,
+      "current_value": 971.0788239495341,
       "max_drawdown": -0.31728507375049575
     },
     "most_volatile": {
       "name": "Random B",
-      "return": 0.04225202742646261,
-      "dollar_change": 42.25202742646252,
-      "current_value": 1042.2520274264625,
+      "return": 0.038109354983923316,
+      "dollar_change": 38.10935498392337,
+      "current_value": 1038.1093549839234,
       "max_drawdown": -0.2580542079421775,
-      "volatility": 0.02191112476481245
+      "volatility": 0.021921500514554246
     },
     "top_holding": {
       "ticker": "PANW",
       "portfolio": "Random A",
-      "return": 2.2065321457433678,
-      "dollar_change": 454.72214459479324,
-      "current_value": 660.8021445947933
+      "return": 2.184596441666658,
+      "dollar_change": 450.20163469866486,
+      "current_value": 656.2816346986649
     },
     "bottom_holding": {
       "ticker": "ALB",
       "portfolio": "Random B",
-      "return": -0.4722648000652946,
-      "dollar_change": -63.75574800881476,
-      "current_value": 71.24425199118524
+      "return": -0.47015589260066704,
+      "dollar_change": -63.471045501090046,
+      "current_value": 71.52895449890995
     },
     "generated_from": "build_ytd_metrics_snapshot_v1"
   },
-  "headline": "Portfolio Outperformance vs. SPY",
-  "summary": "As of December 23, 2026, the portfolio set is outperforming the SPY benchmark with an average return of 8.25% compared to SPY's 8.20%. This outperformance indicates that the portfolio is not only generating positive returns but is also effectively navigating current market conditions. The average alpha of 0.06% further reinforces this position, suggesting that the portfolio is consistently ahead of the benchmark. The top portfolio, 'Random A', has shown exceptional performance with a return of 54.89%, contributing significantly to the overall results. In contrast, the weakest portfolio, 'Google 50', has returned -1.78%, highlighting the variability within the set. Such relative performance is particularly relevant during periods of market stress or uncertainty. Note: Updated 30 minutes before and after market close.",
-  "insight_text": "As of December 23, 2026, the portfolio set is outperforming the SPY benchmark with an average return of 8.25% compared to SPY's 8.20%. This outperformance indicates that the portfolio is not only generating positive returns but is also effectively navigating current market conditions. The average alpha of 0.06% further reinforces this position, suggesting that the portfolio is consistently ahead of the benchmark. The top portfolio, 'Random A', has shown exceptional performance with a return of 54.89%, contributing significantly to the overall results. In contrast, the weakest portfolio, 'Google 50', has returned -1.78%, highlighting the variability within the set. Such relative performance is particularly relevant during periods of market stress or uncertainty. Note: Updated 30 minutes before and after market close.",
+  "headline": "Portfolio Underperforming SPY YTD",
+  "summary": "As of December 22, 2026, the average portfolio return is 7.14%, which trails the SPY benchmark return of 7.54% by approximately 0.40%. This underperformance indicates that the portfolios are not absorbing market stress as effectively as the broader market, which is particularly relevant during periods of macro uncertainty. The top portfolio, 'Random A', has significantly outperformed with a return of 53.83%, contributing positively to the overall average. However, the weakest portfolio, 'Google 50', has a negative return of -2.89%, which further drags down the average. The average alpha of -0.004 suggests that the portfolios are slightly lagging behind the expected performance relative to SPY. Note: Updated 30 minutes before and after market close.",
+  "insight_text": "As of December 22, 2026, the average portfolio return is 7.14%, which trails the SPY benchmark return of 7.54% by approximately 0.40%. This underperformance indicates that the portfolios are not absorbing market stress as effectively as the broader market, which is particularly relevant during periods of macro uncertainty. The top portfolio, 'Random A', has significantly outperformed with a return of 53.83%, contributing positively to the overall average. However, the weakest portfolio, 'Google 50', has a negative return of -2.89%, which further drags down the average. The average alpha of -0.004 suggests that the portfolios are slightly lagging behind the expected performance relative to SPY. Note: Updated 30 minutes before and after market close.",
   "takeaways": [
-    "Portfolio average return: 8.25%, outperforming SPY's 8.20%.",
-    "Average alpha of 0.06% indicates consistent outperformance.",
-    "'Random A' is the top portfolio with a 54.89% return.",
-    "'Google 50' is the weakest portfolio with a -1.78% return.",
-    "Relative performance signals resilience in uncertain market conditions."
+    "Average portfolio return is 7.14%, underperforming SPY's 7.54%.",
+    "Top portfolio 'Random A' shows a strong return of 53.83%.",
+    "Weakest portfolio 'Google 50' has a return of -2.89%.",
+    "Average alpha of -0.004 indicates slight underperformance relative to SPY.",
+    "Market conditions may be impacting portfolio performance compared to SPY."
   ],
   "update_note": "Updated 30 minutes before and after market close."
 }
